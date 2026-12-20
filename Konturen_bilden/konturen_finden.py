@@ -134,5 +134,5 @@ def konturen_finden(kanten_array):
     plt.show()
     return scaled_data
 #
-#pfad = r'/home/robin/SFN/Mondkraterdatierung für sterbliche/Daten/Bilder/png/Mare_Humorum.png'
-#konturen_finden(canny_edge(graustufenumwandlung(pfad)))
+'''pfad = r'/home/robin/Projects/GitHub/EllipseDetection/Daten/Bilder/Ellipsen.jpg'
+konturen_finden(canny_edge(graustufenumwandlung(pfad)))'''
