@@ -3,12 +3,12 @@ Fast ellipse detection approach using least squares Fitting
 
 ## Überblick
 
-Schritt 1: Bildbearbeitung
+- Schritt 1: Bildbearbeitung
     - Eingabebild in graustufen
     - Canny-Edge-Filter auf graustufenbild anwenden --> 2D Kantenbild; Anmerkung: Korrekte Parameter für input Bild müssen Manuell ermittelt werden
-Schritt 2: Kanten des Bildes als zusammenhängende Strukturen (Konturen) speichern (inspiriert von Connected Componet Labeling)
+- Schritt 2: Kanten des Bildes als zusammenhängende Strukturen (Konturen) speichern (inspiriert von Connected Componet Labeling)
     - konturen_bilden.py
-Schritt 3: Fitting
+- Schritt 3: Fitting
     - Da eine Ellipse in kartheischen Koordinaten nicht als Funktion beschrieben beschrieben werden kann, erfolgt der fit in Polarkoordinaten
     - Genauerer Ablauf in fit_process.py --> fitting_loop()
 
