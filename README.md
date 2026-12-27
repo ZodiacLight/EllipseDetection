@@ -9,7 +9,7 @@ Fast ellipse detection approach using least squares Fitting
 - Schritt 2: Kanten des Bildes als zusammenhängende Strukturen (Konturen) speichern (inspiriert von Connected Componet Labeling)
     - konturen_bilden.py
 - Schritt 3: Fitting
-    - Da eine Ellipse in kartheischen Koordinaten nicht als Funktion beschrieben beschrieben werden kann, erfolgt der fit in Polarkoordinaten
+    - Da eine Ellipse in kartheischen Koordinaten nicht als Funktion beschrieben werden kann, erfolgt der fit in Polarkoordinaten
     - Genauerer Ablauf in fit_process.py --> fitting_loop()
 
 ## Funktionsweise der Variante von Connected-Component-Labeling
