@@ -1,6 +1,8 @@
 # Ellipsenerkennung
 Fast ellipse detection approach using least squares Fitting
 
+Externe Bibliotheken: Numpy,Scipy,CV2,Matplotlib,Pillow
+
 ## Überblick
 
 - Schritt 1: Bildbearbeitung
